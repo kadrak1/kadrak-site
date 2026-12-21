@@ -109,7 +109,7 @@ main { padding-top: 60px; }
 .hero { display: flex; gap: 2.2rem; align-items: center; }
 .avatar {
   width: 160px; height: 160px; border-radius: 50%; flex-shrink: 0;
-  background: var(--accent-soft); border: 3px solid var(--accent);
+  background: var(--accent-soft); border: 3px solid var(--text);
   overflow: hidden;
 }
 .avatar img {
