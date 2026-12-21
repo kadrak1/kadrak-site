@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "orcwork",
+    "num": "01",
+    "title": "Orcwork",
+    "tag": "web app",
+    "summary": "Личный помощник в поиске работы: вакансии, резюме, источники.",
+    "description": "Self-hosted приложение, которым я сам пользуюсь в поиске работы: база вакансий с оценками, таргетирование резюме под вакансию, подготовка к интервью. Живёт на домашнем сервере, деплой автоматический через GitHub Actions.",
+    "stack": ["Next.js 16", "TypeScript", "SQLite", "Drizzle", "Docker"],
+    "status": "live",
+    "url": "https://orcwork.kadrak.ru/login",
+    "screenshot": ""
+  },
+  {
+    "slug": "ai-update",
+    "num": "02",
+    "title": "Yet another AI update",
+    "tag": "web app, scraper",
+    "summary": "Лента новостей об ИИ: скраперы источников, категоризация, свежие посты каждый час.",
+    "description": "Агрегатор новостей про искусственный интеллект. Раз в час обходит источники, фильтрует шум и показывает свежую ленту.",
+    "stack": ["Next.js 16", "React 19", "node-cron", "SQLite"],
+    "status": "live",
+    "url": "https://ai.kadrak.ru",
+    "screenshot": ""
+  },
+  {
+    "slug": "wedding",
+    "num": "03",
+    "title": "Wedding Invite",
+    "tag": "static site",
+    "summary": "Свадебное приглашение с формой RSVP.",
+    "description": "Одностраничное приглашение: анимации, форма обратной связи через Google Apps Script.",
+    "stack": ["Vite", "React", "Google Apps Script"],
+    "status": "live",
+    "url": "https://wedding.kadrak.ru",
+    "screenshot": ""
+  },
+  {
+    "slug": "homelab",
+    "num": "04",
+    "title": "Homelab",
+    "tag": "infra",
+    "summary": "Домашний сервер на Raspberry Pi: медиа, фото, файлы, игры.",
+    "description": "Homelab — это больше десятка сервисов, которые работают каждый день: фото, медиа, файлы, игры, этот сайт.",
+    "stack": ["Docker", "Caddy", "Cloudflare Tunnel", "Raspberry Pi 5"],
+    "status": "live",
+    "url": "",
+    "screenshot": ""
+  }
+]
