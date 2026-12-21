@@ -1,0 +1,92 @@
+import { Link } from "react-router-dom";
+import projects from "../data/projects.json";
+import site from "../data/site.json";
+
+export default function Home() {
+  return (
+    <>
+      {/* Hero */}
+      <section className="section">
+        <div className="container hero">
+          <div className="avatar">
+            <img src="/img/ivan.jpg?v=2" alt={site.hero.name} />
+          </div>
+          <div>
+            <h1>{site.hero.name}</h1>
+            <p className="lead">{site.hero.lead}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Проекты */}
+      <section className="section" id="projects">
+        <div className="container">
+          <p className="section-label mono">Проекты</p>
+          <h2>Что я сделал.</h2>
+          <p className="lead">Личные сервисы, живущие на собственном железе.</p>
+          <div style={{ marginTop: "2rem" }}>
+            {projects.map((p) =>
+              p.url ? (
+                <a key={p.slug} href={p.url} target="_blank" rel="noreferrer" className="project-row">
+                  <span className="num mono">{p.num}</span>
+                  <div>
+                    <h3>{p.title}</h3>
+                    <p className="summary">{p.summary}</p>
+                  </div>
+                  <span className="tag mono">{p.tag} ↗</span>
+                </a>
+              ) : (
+                <Link key={p.slug} to={`/projects/${p.slug}`} className="project-row">
+                  <span className="num mono">{p.num}</span>
+                  <div>
+                    <h3>{p.title}</h3>
+                    <p className="summary">{p.summary}</p>
+                  </div>
+                  <span className="tag mono">{p.tag}</span>
+                </Link>
+              )
+            )}
+            <div style={{ borderTop: "1px solid var(--border)" }} />
+          </div>
+        </div>
+      </section>
+
+      {/* Обо мне */}
+      <section className="section" id="about">
+        <div className="container">
+          <p className="section-label mono">Обо мне</p>
+          <h2>Коротко о себе.</h2>
+          <p className="lead">{site.about.lead}</p>
+          <ul className="facts">
+            {site.about.facts.map((f) => (
+              <li key={f.k}>
+                <span className="k mono">{f.k}</span>
+                <span>{f.v}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Контакты */}
+      <section className="section" id="contact">
+        <div className="container">
+          <p className="section-label mono">Контакты</p>
+          <h2>Как связаться.</h2>
+          <div style={{ marginTop: "1.4rem" }}>
+            {site.contacts.map((c) => (
+              <a className="contact-row" key={c.label} href={c.url} target={c.url.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
+                <span className="label">{c.label}</span>
+                <span className="value">{c.value}</span>
+              </a>
+            ))}
+            <div style={{ borderTop: "1px solid var(--border)" }} />
+            <p style={{ marginTop: "1.2rem", color: "var(--muted)" }}>
+              <Link to="/resume" style={{ color: "var(--accent)" }}>Резюме →</Link>
+            </p>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
