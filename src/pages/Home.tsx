@@ -9,7 +9,7 @@ export default function Home() {
       <section className="section">
         <div className="container hero">
           <div className="avatar">
-            <img src="/img/ivan.jpg?v=2" alt={site.hero.name} />
+            <img src="/img/ivan.jpg?v=3" alt={site.hero.name} />
           </div>
           <div>
             <h1>{site.hero.name}</h1>
