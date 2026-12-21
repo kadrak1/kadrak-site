@@ -22,7 +22,7 @@ export default function Home() {
       <section className="section" id="projects">
         <div className="container">
           <p className="section-label mono">Проекты</p>
-          <h2>Что я сделал.</h2>
+          <h2>Что я сделал</h2>
           <p className="lead">Личные сервисы, живущие на собственном железе.</p>
           <div style={{ marginTop: "2rem" }}>
             {projects.map((p) =>
@@ -55,7 +55,7 @@ export default function Home() {
       <section className="section" id="about">
         <div className="container">
           <p className="section-label mono">Обо мне</p>
-          <h2>Коротко о себе.</h2>
+          <h2>Коротко о себе</h2>
           <p className="lead">{site.about.lead}</p>
           <ul className="facts">
             {site.about.facts.map((f) => (
@@ -72,7 +72,7 @@ export default function Home() {
       <section className="section" id="contact">
         <div className="container">
           <p className="section-label mono">Контакты</p>
-          <h2>Как связаться.</h2>
+          <h2>Как связаться</h2>
           <div style={{ marginTop: "1.4rem" }}>
             {site.contacts.map((c) => (
               <a className="contact-row" key={c.label} href={c.url} target={c.url.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
@@ -81,9 +81,18 @@ export default function Home() {
               </a>
             ))}
             <div style={{ borderTop: "1px solid var(--border)" }} />
-            <p style={{ marginTop: "1.2rem", color: "var(--muted)" }}>
-              <Link to="/resume" style={{ color: "var(--accent)" }}>Резюме →</Link>
-            </p>
+            <a className="resume-cta" href="/resume">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+              <span>
+                <strong>Резюме</strong>
+                <small>опыт, навыки, образование · PDF</small>
+              </span>
+            </a>
           </div>
         </div>
       </section>

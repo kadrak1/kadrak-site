@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 
 const NAV = [
+  { to: "/", anchor: "", label: "Главная" },
   { to: "/#projects", anchor: "#projects", label: "Проекты" },
   { to: "/#about", anchor: "#about", label: "Обо мне" },
   { to: "/resume", anchor: "", label: "Резюме" },
@@ -39,7 +40,6 @@ export default function Header() {
   return (
     <header className="header">
       <div className="header-inner">
-        <Link to="/" className="brand">Иван Зырянов</Link>
         <nav className={"nav" + (open ? " open" : "")}>
           {NAV.map((n) => {
             const isActive = n.anchor ? active === n.anchor : pathname === n.to;
