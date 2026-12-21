@@ -99,7 +99,8 @@ main { padding-top: 60px; }
 .section:first-of-type { border-top: none; }
 .section-label {
   color: var(--accent); text-transform: uppercase; margin-bottom: 0.9rem;
-  font-size: 1.08rem; font-weight: 700; letter-spacing: 0.1em;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem; font-weight: 700; letter-spacing: 0.12em;
 }
 .section h2 { font-size: 1.7rem; font-weight: 600; margin-bottom: 1.1rem; }
 .section p.lead { color: var(--muted); max-width: 54ch; }
@@ -128,7 +129,10 @@ main { padding-top: 60px; }
 }
 .project-row:hover { background: var(--hover); }
 .project-row .num { color: var(--muted); }
-.project-row h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.15rem; }
+.project-row h3 {
+  font-family: "Open Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 1.15rem; font-weight: 600; margin-bottom: 0.15rem;
+}
 .project-row:hover h3 { color: var(--accent); }
 .project-row .summary { color: var(--muted); font-size: 0.95rem; }
 .project-row .tag { color: var(--muted); text-transform: uppercase; white-space: nowrap; }
@@ -176,7 +180,11 @@ main { padding-top: 60px; }
 .skill-cat {
   border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1.1rem;
 }
-.skill-cat .k { color: var(--accent); text-transform: uppercase; margin-bottom: 0.4rem; }
+.skill-cat .k {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--accent); text-transform: uppercase; margin-bottom: 0.4rem;
+  font-size: 0.9rem; font-weight: 700; letter-spacing: 0.08em;
+}
 .skill-cat ul { margin: 0; padding-left: 1.1rem; }
 .skill-cat li { font-size: 0.94rem; padding: 0.14rem 0; }
 

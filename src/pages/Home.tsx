@@ -21,7 +21,7 @@ export default function Home() {
       {/* Проекты */}
       <section className="section" id="projects">
         <div className="container">
-          <p className="section-label mono">Проекты</p>
+          <p className="section-label">Проекты</p>
           <p className="lead">Личные сервисы, живущие на собственном железе.</p>
           <div style={{ marginTop: "2rem" }}>
             {projects.map((p) =>
@@ -53,7 +53,7 @@ export default function Home() {
       {/* Обо мне */}
       <section className="section" id="about">
         <div className="container">
-          <p className="section-label mono">Обо мне</p>
+          <p className="section-label">Обо мне</p>
           <p className="lead">{site.about.lead}</p>
           <ul className="facts">
             {site.about.facts.map((f) => (
@@ -69,7 +69,7 @@ export default function Home() {
       {/* Контакты */}
       <section className="section" id="contact">
         <div className="container">
-          <p className="section-label mono">Контакты</p>
+          <p className="section-label">Контакты</p>
           <div style={{ marginTop: "1.4rem" }}>
             {site.contacts.map((c) => (
               <a className="contact-row" key={c.label} href={c.url} target={c.url.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
