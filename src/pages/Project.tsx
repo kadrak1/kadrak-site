@@ -18,11 +18,6 @@ export default function Project() {
     <div className="container page">
       <Link to="/#projects" className="back">← Все проекты</Link>
       <h1>{p.title}</h1>
-      <div className="meta mono">
-        <span>{p.num}</span>
-        <span>{p.tag}</span>
-        <span>{p.status === "live" ? "работает" : p.status}</span>
-      </div>
       <p className="lead" style={{ maxWidth: "60ch" }}>{p.description}</p>
 
       <p className="mono" style={{ marginTop: "1.8rem", color: "var(--muted)" }}>стек</p>
@@ -38,9 +33,7 @@ export default function Project() {
 
       {p.url ? (
         <a className="btn" href={p.url} target="_blank" rel="noreferrer">Открыть {p.url.replace("https://", "")} →</a>
-      ) : (
-        <div className="placeholder">Внешняя ссылка: только из домашней сети.</div>
-      )}
+      ) : null}
     </div>
   );
 }
