@@ -60,7 +60,7 @@ a { color: inherit; text-decoration: none; }
 /* ── шапка ─────────────────────────────────────── */
 .header {
   position: fixed; top: 0; left: 0; right: 0; z-index: 50;
-  background: #ffd54f;
+  background: var(--accent);
   border-bottom: 1px solid var(--border);
 }
 .header-inner {
@@ -94,7 +94,8 @@ a { color: inherit; text-decoration: none; }
 
 /* ── секции ────────────────────────────────────── */
 main { padding-top: 60px; }
-.section { padding: 4.2rem 0; }
+.section { padding: 4.2rem 0; border-top: 1px solid var(--border); }
+.section:first-of-type { border-top: none; }
 .section-label {
   color: var(--accent); text-transform: uppercase; margin-bottom: 0.9rem;
   font-family: Georgia, "Times New Roman", serif;
@@ -217,9 +218,15 @@ main { padding-top: 60px; }
 .footer {
   border-top: 1px solid var(--border); padding: 2.2rem 0 2.6rem;
   color: var(--muted); font-size: 0.88rem;
-  background: #ffd54f;
+  background: var(--accent);
 }
-html[data-theme="dark"] .header, html[data-theme="dark"] .footer { background: var(--accent-soft); }
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .header a,
+html[data-theme="dark"] .nav a,
+html[data-theme="dark"] .theme-btn,
+html[data-theme="dark"] .burger,
+html[data-theme="dark"] .footer,
+html[data-theme="dark"] .footer * { color: var(--bg); }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
 .footer a:hover { color: var(--accent); }
 
