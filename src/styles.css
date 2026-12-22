@@ -103,7 +103,7 @@ main { padding-top: 60px; }
   font-size: 1.3rem; font-weight: 700; letter-spacing: 0.12em;
 }
 .section h2 { font-size: 1.7rem; font-weight: 600; margin-bottom: 1.1rem; }
-.section p.lead { color: var(--muted); }
+.section p.lead { color: var(--muted); font-size: 1.08rem; }
 
 /* hero */
 .hero { display: flex; gap: 2.2rem; align-items: center; }
@@ -116,7 +116,7 @@ main { padding-top: 60px; }
   width: 100%; height: 100%; object-fit: cover;
 }
 .hero h1 { font-size: 2.1rem; font-weight: 600; line-height: 1.05; margin-bottom: 0.7rem; }
-.hero .lead { font-size: 1rem; color: var(--muted); }
+.hero .lead { font-size: 1.08rem; color: var(--muted); }
 @media (max-width: 720px) {
   .hero { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
 }
