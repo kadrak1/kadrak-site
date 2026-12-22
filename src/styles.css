@@ -140,8 +140,12 @@ main { padding-top: 60px; }
 /* факты и контакты */
 .facts { list-style: none; margin-top: 1.2rem; }
 .facts li { padding: 0.55rem 0; border-top: 1px solid var(--border); display: flex; gap: 1rem; font-size: 0.95rem; }
-.facts .k { color: var(--muted); width: 10.5rem; flex-shrink: 0; }
-.facts li span:not(.k) { color: var(--muted); }
+.facts .k {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--accent); text-transform: uppercase;
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
+}
+.facts li span:not(.k) { color: var(--text); }
 .contact-row {
   display: flex; align-items: center; gap: 0.9rem;
   padding: 0.9rem 0.9rem; margin: 0 -0.9rem;
