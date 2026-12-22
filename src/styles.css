@@ -95,8 +95,8 @@ a { color: inherit; text-decoration: none; }
 
 /* ── секции ────────────────────────────────────── */
 main { padding-top: 60px; }
-.section { padding: 4.2rem 0; border-top: 1px solid var(--border); }
-.section:first-of-type { border-top: none; }
+.section { padding: 4.2rem 0; }
+.section:not(:first-of-type) > .container { border-top: 1px solid var(--border); }
 .section-label {
   color: var(--accent); text-transform: uppercase; margin-bottom: 0.9rem;
   font-family: Georgia, "Times New Roman", serif;
@@ -116,15 +116,15 @@ main { padding-top: 60px; }
   width: 100%; height: 100%; object-fit: cover;
 }
 .hero h1 { font-size: 2.1rem; font-weight: 600; line-height: 1.05; margin-bottom: 0.7rem; }
-.hero .lead { font-size: 1.08rem; color: var(--muted); }
+.hero .lead { font-size: 1rem; color: var(--muted); }
 @media (max-width: 720px) {
   .hero { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
 }
 
 /* список проектов */
 .project-row {
-  display: grid; grid-template-columns: 3rem 1fr auto; gap: 1.1rem; align-items: baseline;
-  padding: 1.15rem 0.9rem; margin: 0 -0.9rem;
+  display: grid; grid-template-columns: 3rem 1fr auto; gap: 1rem; align-items: baseline;
+  padding: 1rem 0.9rem; margin: 0 -0.9rem;
   border-top: 1px solid var(--border); transition: background 0.2s;
 }
 .project-row:hover { background: var(--hover); }
@@ -139,7 +139,7 @@ main { padding-top: 60px; }
 
 /* факты и контакты */
 .facts { list-style: none; margin-top: 1.2rem; border-bottom: 1px solid var(--border); }
-.facts li { padding: 0.75rem 0; border-top: 1px solid var(--border); display: flex; gap: 1rem; font-size: 0.95rem; }
+.facts li { margin: 0 -0.9rem; padding: 1rem 0.9rem; border-top: 1px solid var(--border); display: flex; gap: 1rem; font-size: 0.95rem; }
 .facts .k {
   color: var(--text); text-transform: none;
   font-size: 1rem; font-weight: 600;
@@ -147,8 +147,8 @@ main { padding-top: 60px; }
 }
 .facts li span:not(.k) { color: var(--muted); }
 .contact-row {
-  display: flex; align-items: center; gap: 0.9rem;
-  padding: 0.9rem 0.9rem; margin: 0 -0.9rem;
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 0.9rem; margin: 0 -0.9rem;
   border-top: 1px solid var(--border); transition: background 0.2s;
 }
 .contact-row:hover { background: var(--hover); }
