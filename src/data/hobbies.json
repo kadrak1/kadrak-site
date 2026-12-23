@@ -1,8 +1,8 @@
 {
   "now": {
-    "game": { "label": "Играю", "icon": "🎮", "title": "Minecraft", "url": "", "note": "домашний сервер для друзей" },
-    "book": { "label": "Читаю", "icon": "📖", "title": "", "url": "", "note": "" },
-    "show": { "label": "Смотрю", "icon": "📺", "title": "", "url": "", "note": "" }
+    "game": { "label": "Играю", "icon": "🎮", "title": "Герои меча и магии: Olden Era", "url": "https://store.steampowered.com/app/3105440", "note": "преквел легендарной серии" },
+    "book": { "label": "Читаю", "icon": "📖", "title": "Прежде чем их повесят", "url": "https://www.livelib.ru/book/1004187547-pervyj-zakon-prezhde-chem-ih-povesyat-dzho-aberkrombi", "note": "Джо Аберкромби" },
+    "show": { "label": "Смотрю", "icon": "📺", "title": "Основание", "url": "https://www.kinopoisk.ru/series/462765/", "note": "Apple TV+" }
   },
   "sections": [
     {
