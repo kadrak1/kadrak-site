@@ -236,6 +236,19 @@ main { padding-top: 60px; flex: 1; }
 .hobby-list { list-style: none; }
 .hobby-list li { padding: 0.5rem 0; border-top: 1px solid var(--border); }
 
+/* мобилка: резюме и увлечения */
+@media (max-width: 720px) {
+  .page { padding: 1.6rem 0 3rem; }
+  .back { margin-bottom: 1.1rem; }
+  .page h1 { font-size: 1.8rem; }
+  .page .lead { margin-bottom: 0.4rem; }
+  .resume h2, .hobbies h2 { padding-top: 1.15rem; margin-bottom: 0.75rem; font-size: 1.35rem; }
+  .job { margin-bottom: 1.4rem; }
+  .job-title { font-size: 1rem; }
+  .now-playing { padding: 0.85rem 0.9rem; }
+  .resume-cta { margin-top: 1rem; }
+}
+
 /* футер */
 .footer {
   border-top: 1px solid var(--border); padding: 2.2rem 0 2.6rem;
