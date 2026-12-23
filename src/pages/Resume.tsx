@@ -68,7 +68,6 @@ export default function Resume() {
         <li>email: <a href={"mailto:" + c.email}>{c.email}</a></li>
         <li>Telegram: <a href={"https://t.me/" + c.telegram} target="_blank" rel="noreferrer">@{c.telegram}</a></li>
         <li>LinkedIn: <a href={"https://linkedin.com/in/" + c.linkedin} target="_blank" rel="noreferrer">linkedin.com/in/{c.linkedin}</a></li>
-        <li>GitHub: <a href={"https://github.com/" + c.github} target="_blank" rel="noreferrer">{c.github}</a></li>
       </ul>
     </div>
   );
