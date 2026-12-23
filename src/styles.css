@@ -220,13 +220,16 @@ main { padding-top: 60px; flex: 1; }
 /* увлечения */
 .hobbies h2 { border-top: 1px solid var(--border); padding-top: 1.6rem; }
 .hobbies .section-note { margin-bottom: 0.6rem; font-size: 0.85rem; }
+.now-grid { display: flex; flex-direction: column; gap: 0.6rem; }
 .now-playing {
   display: flex; align-items: center; gap: 0.9rem;
-  padding: 1rem 0.9rem; margin: 0.6rem -0.9rem 0;
+  padding: 1rem 0.9rem;
   border: 1px solid var(--border); border-radius: 10px;
   background: var(--surface);
 }
 .now-playing .np-icon { font-size: 1.6rem; }
+.now-playing .np-body { display: flex; flex-direction: column; gap: 0.15rem; }
+.now-playing .np-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
 .now-playing .np-title { font-weight: 600; }
 .now-playing a.np-title { color: var(--accent); }
 .now-playing .np-note { color: var(--muted); font-size: 0.88rem; }

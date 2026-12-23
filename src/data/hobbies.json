@@ -1,9 +1,8 @@
 {
-  "nowPlaying": {
-    "title": "Minecraft",
-    "url": "",
-    "icon": "⛏️",
-    "note": "домашний сервер для друзей"
+  "now": {
+    "game": { "label": "Играю", "icon": "🎮", "title": "Minecraft", "url": "", "note": "домашний сервер для друзей" },
+    "book": { "label": "Читаю", "icon": "📖", "title": "", "url": "", "note": "" },
+    "show": { "label": "Смотрю", "icon": "📺", "title": "", "url": "", "note": "" }
   },
   "sections": [
     {
