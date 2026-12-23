@@ -6,6 +6,7 @@ const NAV = [
   { to: "/#projects", anchor: "#projects", label: "Проекты" },
   { to: "/#about", anchor: "#about", label: "Обо мне" },
   { to: "/resume", anchor: "", label: "Резюме" },
+  { to: "/hobbies", anchor: "", label: "Увлечения" },
   { to: "/#contact", anchor: "#contact", label: "Контакты" },
 ];
 

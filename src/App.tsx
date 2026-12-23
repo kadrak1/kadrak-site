@@ -6,6 +6,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import Home from "./pages/Home";
 import Project from "./pages/Project";
 import Resume from "./pages/Resume";
+import Hobbies from "./pages/Hobbies";
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/projects/:slug" element={<Project />} />
           <Route path="/resume" element={<Resume />} />
+          <Route path="/hobbies" element={<Hobbies />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

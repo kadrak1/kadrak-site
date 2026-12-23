@@ -217,6 +217,22 @@ main { padding-top: 60px; flex: 1; }
 .resume-points li { padding: 0.22rem 0; color: var(--text); font-size: 0.96rem; }
 .resume a { color: var(--accent); }
 
+/* увлечения */
+.hobbies h2 { border-top: 1px solid var(--border); padding-top: 1.6rem; }
+.hobbies .section-note { margin-bottom: 0.6rem; font-size: 0.85rem; }
+.now-playing {
+  display: flex; align-items: center; gap: 0.9rem;
+  padding: 1rem 0.9rem; margin: 0.6rem -0.9rem 0;
+  border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface);
+}
+.now-playing .np-icon { font-size: 1.6rem; }
+.now-playing .np-title { font-weight: 600; }
+.now-playing a.np-title { color: var(--accent); }
+.now-playing .np-note { color: var(--muted); font-size: 0.88rem; }
+.hobby-list { list-style: none; }
+.hobby-list li { padding: 0.5rem 0; border-top: 1px solid var(--border); }
+
 /* футер */
 .footer {
   border-top: 1px solid var(--border); padding: 2.2rem 0 2.6rem;
