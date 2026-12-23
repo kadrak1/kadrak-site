@@ -30,7 +30,7 @@ export default function Hobbies() {
           {s.note && <p className="mono muted section-note">{s.note}</p>}
           {s.items.length > 0 ? (
             <ul className="hobby-list">
-              {s.items.map((it, j) => (
+              {(s.items as { title: string; url?: string }[]).map((it, j) => (
                 <li key={j}>
                   {it.url ? (
                     <a href={it.url} target="_blank" rel="noreferrer">{it.title}</a>
