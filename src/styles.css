@@ -259,6 +259,29 @@ main { padding-top: 60px; flex: 1; }
 .np-line .np-link { color: var(--text); }
 .np-line .np-spotify { flex-shrink: 0; }
 .hero .np-line { margin: 0.35rem 0 0.55rem; }
+.eq {
+  display: inline-flex; align-items: flex-end; gap: 2.5px;
+  height: 18px; flex-shrink: 0;
+}
+.eq i {
+  width: 3px; border-radius: 1px;
+  background: #1DB954;
+  height: 6px;
+}
+.eq.playing i {
+  animation: eq-bounce 1.05s ease-in-out infinite;
+}
+.eq.playing i:nth-child(1) { animation-delay: 0s; }
+.eq.playing i:nth-child(2) { animation-delay: 0.26s; }
+.eq.playing i:nth-child(3) { animation-delay: 0.13s; }
+.eq.playing i:nth-child(4) { animation-delay: 0.39s; }
+@keyframes eq-bounce {
+  0%, 100% { height: 5px; }
+  50% { height: 17px; }
+}
+.eq.paused i {
+  height: 4px; opacity: 0.45;
+}
 @media (max-width: 720px) {
   .page { padding: 1.6rem 0 3rem; }
   .back { margin-bottom: 1.1rem; }

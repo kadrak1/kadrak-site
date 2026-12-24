@@ -12,6 +12,14 @@ function SpotifyIcon() {
   );
 }
 
+function Equalizer({ playing }: { playing: boolean }) {
+  return (
+    <span className={"eq" + (playing ? " playing" : " paused")} title={playing ? "играет сейчас" : "последнее прослушанное"}>
+      <i /><i /><i /><i />
+    </span>
+  );
+}
+
 export default function NowPlaying() {
   const [s, setS] = useState<SpState | null>(null);
   useEffect(() => {
@@ -38,8 +46,7 @@ export default function NowPlaying() {
   );
   return (
     <div className="np-line">
-      <SpotifyIcon />
-      <span className={s.playing ? "live-dot" : "live-dot off"} title={s.playing ? "играет сейчас" : "последнее прослушанное"} />
+      <Equalizer playing={s.playing} />
       {s.url ? (
         <a href={s.url} target="_blank" rel="noreferrer" className="np-link">{label}</a>
       ) : (
