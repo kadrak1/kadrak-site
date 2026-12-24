@@ -93,6 +93,13 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Сейчас слушаю */}
+      <section className="section" id="music">
+        <div className="container">
+          <NowPlaying />
+        </div>
+      </section>
     </>
   );
 }

@@ -250,7 +250,17 @@ main { padding-top: 60px; flex: 1; }
 .hobby-list { list-style: none; }
 .hobby-list li { padding: 0.5rem 0; border-top: 1px solid var(--border); }
 
-/* мобилка: резюме и увлечения */
+/* сейчас слушаю — строка на главной */
+.np-line {
+  display: flex; align-items: center; gap: 0.8rem;
+  font-family: "Open Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 0.98rem;
+}
+.np-line .np-art { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; }
+.np-line .np-link { color: var(--text); }
+.np-line .np-sep { color: var(--muted); }
+.np-line .np-state { font-size: 0.8rem; }
+.np-line .live-dot { flex-shrink: 0; }
 @media (max-width: 720px) {
   .page { padding: 1.6rem 0 3rem; }
   .back { margin-bottom: 1.1rem; }
