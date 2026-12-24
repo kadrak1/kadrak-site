@@ -14,6 +14,7 @@ export default function Home() {
           </div>
           <div>
             <h1>{site.hero.name}</h1>
+            <NowPlaying />
             <p className="lead">{site.hero.lead}</p>
           </div>
         </div>

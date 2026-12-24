@@ -256,11 +256,9 @@ main { padding-top: 60px; flex: 1; }
   font-family: "Open Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   font-size: 0.98rem;
 }
-.np-line .np-art { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; }
 .np-line .np-link { color: var(--text); }
-.np-line .np-sep { color: var(--muted); }
-.np-line .np-state { font-size: 0.8rem; }
-.np-line .live-dot { flex-shrink: 0; }
+.np-line .np-spotify { flex-shrink: 0; }
+.hero .np-line { margin: 0.35rem 0 0.55rem; }
 @media (max-width: 720px) {
   .page { padding: 1.6rem 0 3rem; }
   .back { margin-bottom: 1.1rem; }
