@@ -1,4 +1,9 @@
 {
+  "spotify": {
+    "endpoint": "https://nowplaying.kadrak.ru/now-playing",
+    "label": "Слушаю",
+    "icon": "🎧"
+  },
   "now": {
     "game": { "label": "Играю", "icon": "🎮", "title": "Герои меча и магии: Olden Era", "url": "https://store.steampowered.com/app/3105440", "note": "" },
     "book": { "label": "Читаю", "icon": "📖", "title": "Прежде чем их повесят", "url": "https://www.livelib.ru/book/1004187547-pervyj-zakon-prezhde-chem-ih-povesyat-dzho-aberkrombi", "note": "Джо Аберкромби" },

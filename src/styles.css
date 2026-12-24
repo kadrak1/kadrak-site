@@ -233,6 +233,20 @@ main { padding-top: 60px; flex: 1; }
 .now-playing .np-title { font-weight: 600; }
 .now-playing a.np-title { color: var(--accent); }
 .now-playing .np-note { color: var(--muted); font-size: 0.88rem; }
+.spotify-card {
+  display: flex; align-items: center; gap: 0.9rem;
+  padding: 0.9rem;
+  border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface);
+}
+.spotify-card .sp-art { width: 64px; height: 64px; border-radius: 6px; object-fit: cover; }
+.live-dot {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  background: #1db954; margin-right: 0.4rem;
+  animation: pulse 1.6s ease infinite;
+}
+.live-dot.off { background: var(--muted); animation: none; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
 .hobby-list { list-style: none; }
 .hobby-list li { padding: 0.5rem 0; border-top: 1px solid var(--border); }
 
