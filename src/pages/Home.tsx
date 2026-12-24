@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import NowPlaying from "../components/NowPlaying";
 import projects from "../data/projects.json";
 import site from "../data/site.json";
 

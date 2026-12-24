@@ -7,7 +7,6 @@ import Home from "./pages/Home";
 import Project from "./pages/Project";
 import Resume from "./pages/Resume";
 import Hobbies from "./pages/Hobbies";
-import NowPlaying from "./components/NowPlaying";
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
