@@ -3,14 +3,6 @@ import { useEffect, useState } from "react";
 type SpState = { fetched: number; playing: boolean; title: string; artists: string; art: string; url: string };
 const ENDPOINT = "https://nowplaying.kadrak.ru/now-playing";
 
-function Equalizer({ playing }: { playing: boolean }) {
-  return (
-    <span className={"eq" + (playing ? " playing" : " paused")} title={playing ? "играет сейчас" : "последнее прослушанное"}>
-      <i /><i /><i /><i />
-    </span>
-  );
-}
-
 export default function NowPlaying() {
   const [s, setS] = useState<SpState | null>(null);
   useEffect(() => {
@@ -37,7 +29,12 @@ export default function NowPlaying() {
   );
   return (
     <div className="np-line">
-      <Equalizer playing={s.playing} />
+      <img
+        className={"np-wave" + (s.playing ? " playing" : "")}
+        src="/icons8-audio-wave.png"
+        alt="Сейчас слушаю"
+        title={s.playing ? "играет сейчас" : "последнее прослушанное"}
+      />
       {s.url ? (
         <a href={s.url} target="_blank" rel="noreferrer" className="np-link">{label}</a>
       ) : (
