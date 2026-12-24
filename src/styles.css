@@ -260,8 +260,7 @@ main { padding-top: 60px; flex: 1; }
 .np-line .np-spotify { flex-shrink: 0; }
 .hero .np-line { margin: 0.35rem 0 0.55rem; }
 .np-line .np-wave {
-  width: 32px; height: 32px; object-fit: contain; flex-shrink: 0;
-  border-radius: 6px;
+  width: 28px; height: 28px; object-fit: contain; flex-shrink: 0;
 }
 .np-line .np-wave.playing { animation: wave-pulse 1.2s ease infinite; }
 @keyframes wave-pulse {

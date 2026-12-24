@@ -31,7 +31,7 @@ export default function NowPlaying() {
     <div className="np-line">
       <img
         className={"np-wave" + (s.playing ? " playing" : "")}
-        src="/icons8-audio-wave.png"
+        src="/icons8-audio-wave2.png"
         alt="Сейчас слушаю"
         title={s.playing ? "играет сейчас" : "последнее прослушанное"}
       />
