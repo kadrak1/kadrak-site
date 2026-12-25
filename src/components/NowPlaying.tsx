@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import LottieWave from "./LottieWave";
 
 type SpState = { fetched: number; playing: boolean; title: string; artists: string; art: string; url: string };
 const ENDPOINT = "https://nowplaying.kadrak.ru/now-playing";
@@ -29,12 +30,7 @@ export default function NowPlaying() {
   );
   return (
     <div className="np-line">
-      <img
-        className={"np-wave" + (s.playing ? " playing" : "")}
-        src="/icons8-audio-wave2.png"
-        alt="Сейчас слушаю"
-        title={s.playing ? "играет сейчас" : "последнее прослушанное"}
-      />
+      <LottieWave playing={s.playing} />
       {s.url ? (
         <a href={s.url} target="_blank" rel="noreferrer" className="np-link">{label}</a>
       ) : (
