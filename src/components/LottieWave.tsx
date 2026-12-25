@@ -21,7 +21,8 @@ export default function LottieWave({ playing }: Props) {
     }) as unknown as Anim;
     animRef.current.addEventListener("DOMLoaded", () => {
       readyRef.current = true;
-      if (!playing) animRef.current?.goToAndStop(0, true);
+      if (playing) animRef.current?.play();
+      else animRef.current?.goToAndStop(0, true);
     });
     return () => {
       animRef.current?.destroy();
